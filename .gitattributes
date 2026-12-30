@@ -1,0 +1,11 @@
+* text=auto
+*.py text eol=lf
+*.cs text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.md text eol=lf
+*.blend binary
+*.gif binary
+*.mp4 binary
+*.png binary
+*.wav binary

@@ -1,0 +1,5 @@
+{
+ "FileVersion":3, "Version":4, "VersionName":"4.0", "FriendlyName":"Pose Links",
+ "Category":"Animation","CanContainContent":false,
+ "Modules":[{"Name":"PoseLinks","Type":"Runtime","LoadingPhase":"Default"}]
+}

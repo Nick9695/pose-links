@@ -1,0 +1,20 @@
+# Portable Windows dependency. Ship in a release archive.
+/tools/rhubarb.exe
+/tools/res/
+/dist/
+# Local takes, build products and scratch files
+/take-*/
+/renders/
+/examples/scenes/renders/
+*.blend[0-9]*
+*.blend@
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+/engines/unreal/PoseLinks/Binaries/
+/engines/unreal/PoseLinks/Intermediate/
+/engines/unreal/PoseLinks/Saved/
